@@ -1,0 +1,21 @@
+# Core data analysis
+numpy==1.26.4
+pandas==2.3.3
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+missingno==0.5.2
+
+# Machine learning and preprocessing
+scikit-learn==1.7.2
+
+# Outlier detection helper used in the EDA notebook
+datasist==1.5.3
+
+# Notebook environment
+jupyter==1.0.0
+ipykernel==6.28.0
+
+# Advanced Dimensionality Reduction
+umap-learn==0.5.6
